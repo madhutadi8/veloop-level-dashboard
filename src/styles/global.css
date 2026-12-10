@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Main theme */
+  --bg-main: #161827;
+  --bg-card: #202438;
+  --bg-soft: #292e43;
+
+  /* Golden theme */
+  --gold: #d9ad52;
+  --gold-light: #f1d48b;
+  --gold-dark: #a77b2e;
+
+  /* Supporting colours */
+  --silver: #c5c9d4;
+  --white: #ffffff;
+  --lavender: #a99bcf;
+  --mint: #63edbd;
+  --coral: #ff927e;
+
+  /* Text colours */
+  --text-main: #f4f5fa;
+  --text-muted: #929bb1;
+
+  /* Borders and effects */
+  --border: rgba(217, 173, 82, 0.18);
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  --radius: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--bg-main);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dark);
+  border-radius: 10px;
+}
+.hero-content h2 {
+  color: #ffffff;
+}
+
+.hero-content h2 span {
+  color: #d9ad52;
+}
+.hero-card {
+  border: 1px solid rgba(217, 173, 82, 0.28);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25),
+              0 0 20px rgba(217, 173, 82, 0.05);
+}
